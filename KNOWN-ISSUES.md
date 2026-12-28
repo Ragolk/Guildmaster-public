@@ -12,6 +12,8 @@ Version 0.6.0-alpha.65. This is a pre-alpha: this list is not complete. Seen som
 - **Creating the world is long**, once only: 36 minutes on our test PC, longer on a slower one. Keep the PC on.
 - **Memory.** 16 GB is recommended. A PC with 8 GB has not been tried.
 - **English client.** The game's texts come from your client. Most of our testing was done with a French client.
+- **First login.** We tested the installation up to the finished world. Starting the game from the launcher, logging in for the first time
+  and founding the guild are still being tested. If you get stuck there, tell us.
 - **Alliance.** Our full installation test was done with a Horde world. An Alliance world has not been through the same test yet.
 
 ## In the app

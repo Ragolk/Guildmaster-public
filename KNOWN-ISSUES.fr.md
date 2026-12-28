@@ -12,6 +12,8 @@ Version 0.6.0-alpha.65. C'est une pré-alpha : cette liste n'est pas complète. 
 - **La création du monde est longue**, une seule fois : 36 minutes sur notre PC d'essai, davantage sur un PC plus lent. Laissez le PC allumé.
 - **Mémoire.** 16 Go conseillés. Un PC de 8 Go n'a pas été essayé.
 - **Client anglais.** Les textes du jeu viennent de votre client. L'essentiel de nos essais a été fait avec un client français.
+- **Première connexion.** Nous avons essayé l'installation jusqu'au monde créé. Le lancement du jeu depuis le launcher, la première
+  connexion et la fondation de la guilde sont encore en cours d'essai. Si vous restez bloqué là, dites-le-nous.
 - **Alliance.** Notre essai complet d'installation a été fait avec un monde de la Horde. Un monde de l'Alliance n'a pas encore passé le même essai.
 
 ## Dans l'appli
